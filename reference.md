@@ -162,12 +162,27 @@ A third split (separate from training and test), used to tune hyperparameters wi
 
 ---
 
-## Want to go deeper after this course?
+## End-of-module project (optional)
 
-## End-of-module project
+You can put this module into practice with a small team project. It is **optional and not marked**, and instructors will give you comments on your work.
 
-The **default project for this module is a Kaggle competition** — you'll pick a contest, apply the L01–L10 workflow end-to-end, and submit your notebook + leaderboard score. Details will be shared in the final lesson.
+**What you do:** form a team of any size, choose a topic that interests you, and build a model that helps someone make a real decision. For example: *"A family is selling their flat. What asking price is realistic?"*
 
+**What you hand in:** slides, one notebook and a GitHub link. You then present for 15 minutes, followed by 5 minutes of questions.
+
+**DS7 dates:**
+
+| Date | What happens |
+|---|---|
+| Sat 9 Jan 2027 | Bring your team, topic and dataset to coaching |
+| Fri 12 Feb 2027, 23:59 | Submit your work |
+| Sat 13 Feb 2027 | Present your project |
+
+You do not need to know any machine learning to start. This week, just notice decisions around you that data could help with. Lessons 3.1 to 3.4 cover the modelling you need.
+
+**Full details:** [Module 3 project brief](./project-brief.md)
+
+---
 
 ## Want to go deeper after this course?
 

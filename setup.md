@@ -290,7 +290,7 @@ You're probably running notebooks from `/mnt/c/...` (the Windows filesystem). Mo
 
 ### Something else broke
 
-Open an issue: https://github.com/6m-data-3.1-Introduction-to-Machine-Learning/issues. Include:
+Open an issue: https://github.com/su-ntu-ctp/6m-data-3.1-Introduction-to-Machine-Learning/issues. Include:
 - macOS or WSL? (and version)
 - Output of `conda --version`, `python --version`, `pip show torch transformers`
 - The full error traceback
